@@ -61,11 +61,11 @@ def main() -> None:
     # )
 
     # Run a query — the agent will automatically pick the right tool
-    response = agent("What's the weather like in Tokyo?")
+    response = agent("What's the weather like in DC?")
     print(response)
 
     # Multi-turn: the agent remembers context
-    response = agent("Now calculate a 20% tip on a $85 dinner bill")
+    response = agent("Now calculate a 20% tax on a $400 bill")
     print(response)
 
 
