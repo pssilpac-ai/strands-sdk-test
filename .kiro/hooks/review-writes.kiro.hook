@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "name": "Review Write Operations",
+  "description": "Before any file write, the agent verifies the change follows Python project standards (type hints, docstrings, PEP 8).",
+  "version": "1",
+  "when": {
+    "type": "preToolUse",
+    "toolTypes": [
+      "write"
+    ]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Before writing this file, verify it follows our Python standards: type hints on all functions, docstrings on public APIs, PEP 8 naming, and proper error handling."
+  }
+}
